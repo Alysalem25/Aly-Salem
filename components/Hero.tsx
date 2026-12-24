@@ -24,7 +24,8 @@ export default function Hero() {
     if (!reduce) { ry.set((px - 0.5) * 14); rx.set((0.5 - py) * 14); }
   };
   return (
-    <section id="home" onPointerMove={move} className="relative flex mt-16 mx-20  md:mt-20 min-h-[80vh] flex-col justify-center gap-8">
+    <section id="home" onPointerMove={move} className="relative flex mt-16 mx-auto  md:mt-20 min-h-[80vh] flex-col 
+    justify-center gap-8 wrap relative flex min-h-[80vh] flex-col justify-center gap-8 py-12">
       <div aria-hidden className="hero-grid absolute inset-0 -z-10" />
       <div className="grid items-center gap-10 md:grid-cols-[1.4fr_1fr]">
         <div>

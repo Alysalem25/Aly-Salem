@@ -228,7 +228,7 @@ export default function Trace() {
                   : "border-line text-mut"
                 }`}
             >
-              <div className="flex items-center justify-between gap-3">
+              {/* <div className="flex items-center justify-between gap-3">
                 <span className="font-semibold text-s">
                   {String(i + 1).padStart(2, "0")}. {stage.name}{": "}
                   <p className="inline text-xs leading-relaxed text-mut">
@@ -242,8 +242,15 @@ export default function Trace() {
                 <span>
                   {blocked ? "✕ FAILED" : hit ? "✓" : ""}
                 </span>
+              </div> */}
+              <div className="flex flex-col gap-2">
+                <div className="flex justify-between gap-3">
+                  <span className="font-semibold">{String(i + 1).padStart(2, "0")}. {stage.name}</span>
+                  <span className="shrink-0">{blocked ? "✕ FAILED" : hit ? "✓" : ""}</span>
+                </div>
+                <p className="text-xs leading-relaxed text-mut">{stage.evidence}</p>
+                <span className="text-xs opacity-70">{stage.skill}</span>
               </div>
-
 
             </motion.li>
           );

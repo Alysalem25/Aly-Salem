@@ -36,7 +36,7 @@ export default function Home() {
       </section> */}
       <Hero />
       <Marquee items={stack} />
-      <section id="about" className="mt-16 mx-20 md:mt-20  grid gap-10 md:grid-cols-2">
+      <section id="about" className="w-full    md:mt-20  wrap mt-20 grid gap-10 md:grid-cols-2">
         <Reveal><h2 className="mb-6 text-4xl md:text-6xl">About</h2>
           <p className="text-xl">
             I'm a full-stack developer with a strong focus on backend engineering, building web applications that solve real business problems. Since 2022, I've been developing my skills across the full software development lifecycle, working with technologies like React, Next.js, Node.js, Express.js, NestJS, and MongoDB, while expanding my knowledge of system design, application security, and software testing.
@@ -50,8 +50,8 @@ export default function Home() {
         </Reveal>
         <Reveal><Trace /></Reveal>
       </section>
-      <section id="skills" className=" mx-20 grid gap-10 md:mt-20  mt-28"><H>Skills</H><Tabs /></section>
-      <section id="work" className=" mx-20 grid gap-10 md:mt-20  mt-28"><H>Selected work</H><Projects /></section>
+      <section id="skills" className="mx-auto  grid gap-10 md:mt-20   wrap mt-28"><H>Skills</H><Tabs /></section>
+      <section id="work" className="mx-auto  grid gap-10 md:mt-20   wrap mt-28"><H>Selected work</H><Projects /></section>
       {/* <section id="experience" className="mx-20 grid gap-10 md:mt-20 mt-28"><H>Experience</H>
         <ol className="border-l border-line">
           {me.experience.map(([when, what, how]) => <li key={what}>

@@ -59,7 +59,7 @@ export default function ContactSection({ me }: { me: { email: string; phone: str
         <section
             id="contact"
             
-            className="relative mx-6 mt-32 overflow-hidden rounded-3xl border border-line p-6 md:mx-20 md:p-12"
+            className=" mx-auto rounded-3xl border border-line p-6  md:p-12 wrap relative mt-32 overflow-hidden py-12"
         >
             <div className="pointer-events-none absolute -right-32 -top-32 h-80 w-80 rounded-full bg-accent/10 blur-[100px]" />
 

@@ -45,7 +45,7 @@ export default function Journey() {
   };
 
   return (
-    <section id="experience" className="mt-28  mx-20 grid gap-10 md:mt-20">
+    <section id="experience" className="mx-auto   grid gap-10 md:mt-20 wrap mt-28">
       <h2 className="text-4xl md:text-7xl">From zero to engineer.</h2>
       <p className="mb-8 mt-4 max-w-xl text-mut">The commit history of my journey. Scroll through it, or let me tell it.</p>
       <div className="mb-14 flex flex-wrap gap-2">
