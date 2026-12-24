@@ -21,7 +21,6 @@ export default function Nav() {
           ["/#contact", "Contact"]].map(([h, l]) => <Link key={h} href={h} onClick={() => setOpen(false)}>{l}</Link>)}
         </div>
         <button onClick={theme} aria-label="Switch color theme" className="p-2"><Moon size={18} /></button>
-        <a href="/Aly-Salem-CV.pdf" target="_blank" rel="noopener noreferrer" className="sm:hidden">Download CV</a>
         <button className="p-2 md:hidden" aria-label="Menu" aria-expanded={open} aria-controls="menu" onClick={() => setOpen(!open)}>{open ? <X /> : <Menu />}</button>
       </nav>
     </header>

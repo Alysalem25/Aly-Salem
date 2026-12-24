@@ -40,7 +40,7 @@ export default function Hero() {
             </span>
           </h1>
           <div className="mt-8 flex flex-wrap gap-3">
-            {[["#work", "View my work"], ["/cv", "Download CV"], ["#about", "About Me"]].map(([href, label], n) => (
+            {[["#work", "View my work"], ["/Aly-Salem-CV.pdf", "Download CV"], ["#about", "About Me"]].map(([href, label], n) => (
               <motion.a key={href} href={href} whileHover={{ y: -4 }} whileTap={{ scale: 0.95 }} className={`btn ${n === 0 ? "btn-main" : ""}`}>{label}</motion.a>
             ))}
           </div>
