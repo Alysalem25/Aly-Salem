@@ -117,6 +117,7 @@ import Nav from "@/components/Nav";
 import ThemeScript from "@/components/ThemeScript";
 import { Motion, Progress } from "@/components/fx";
 import profile from "@/data/profile.json";
+import Loader from "@/components/Loader";
 import "./globals.css";
 
 const siteUrl = process.env.SITE_URL || "http://localhost:3000";
@@ -189,6 +190,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
       <body className="font-sans">
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(person) }} />
         <Motion>
+          <Loader />
           <Progress />
           <Nav />
           <main className="m-0 w-full">{children}</main>

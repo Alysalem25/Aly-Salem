@@ -35,7 +35,9 @@ export default function Loader() {
         <motion.div exit={{ y: "-100%" }} transition={{ duration: 0.8, ease: [0.76, 0, 0.24, 1] }}
           className="fixed inset-0 z-50 flex flex-col justify-between bg-bg p-6 md:p-12">
           <p className="font-mono text-sm text-mut">Full-Stack Developer</p>
-          <p className="text-center text-5xl font-bold uppercase tracking-tighter md:text-8xl">Aly Salem<span className="text-ink">.</span></p>
+          <p className="text-center text-5xl font-bold uppercase tracking-tighter md:text-8xl">
+            <span className="beforeName text-ink ">&lt;</span>
+            Aly Salem<span className="text-ink">/{">"}</span></p>
           <div>
             <p className="mb-3 text-right font-mono text-5xl">{String(n).padStart(3, "0")}</p>
             <div className="h-1 bg-line"><div className="h-full bg-acc" style={{ width: `${n}%` }} /></div>

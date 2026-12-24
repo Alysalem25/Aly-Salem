@@ -171,3 +171,25 @@ section {
 
 html, body { overflow-x: clip; }
 h1, h2, h3 { overflow-wrap: break-word; }
+
+
+.beforeName {
+  display: inline-block; /* Required if applied to a <span> */
+  opacity: 1;
+  transform: rotate(0deg);
+  transform-origin: right bottom; /* Pivots downward into view rather than swinging left/out of bounds */
+  animation: rotate .8s linear 1
+}
+
+@keyframes rotate {
+    /* opacity: 0; */
+    from {
+        opacity: 0;
+        transform: rotate(-60deg);
+    }
+    /* transform: rotate(-60deg); */
+    to {
+        opacity: 1;
+        transform: rotate(0deg)
+    }
+}
