@@ -1,0 +1,198 @@
+[
+    {
+        "date": "2021 – 2022",
+        "branch": "learn",
+        "title": "The Beginning",
+        "role": "Self-taught",
+        "story": "I started with pure curiosity, learning from YouTube and online resources, making mistakes and improving through practice.",
+        "skills": [
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "Self-learning"
+        ]
+    },
+    {
+        "date": "Early stage",
+        "branch": "community",
+        "title": "Code Club",
+        "role": "First learning community",
+        "story": "I moved from learning alone to learning with other people, through guided practical exercises.",
+        "skills": [
+            "Guided practice"
+        ]
+    },
+    {
+        "date": "Jan 2022 – Feb 2023",
+        "branch": "learn",
+        "title": "Amideast Cairo",
+        "role": "Full-Stack scholarship",
+        "story": "My first structured technical education, where I saw how technologies work together to build complete applications.",
+        "skills": [
+            "C#",
+            ".NET",
+            "JavaScript"
+        ]
+    },
+    {
+        "date": "Bridge Plus",
+        "branch": "community",
+        "title": "AUC",
+        "role": "American University in Cairo",
+        "story": "I learned that good developers also communicate, collaborate and present ideas.",
+        "skills": [
+            "Communication",
+            "Collaboration"
+        ]
+    },
+    {
+        "date": "Jan – Jul 2023",
+        "branch": "learn",
+        "title": "RMZ Tech",
+        "role": "Full-Stack Developer Diploma",
+        "story": "A turning point: I went from understanding concepts to actually building software.",
+        "skills": [
+            "Vue.js",
+            "PHP",
+            "Laravel",
+            "MySQL",
+            "REST APIs"
+        ]
+    },
+    {
+        "date": "Sep 2023",
+        "branch": "community",
+        "title": "NASA Space Apps Cairo",
+        "role": "Hackathon",
+        "story": "I helped build a creative web experience on NASA open data, under real time pressure.",
+        "skills": [
+            "React",
+            "Three.js",
+            "Tailwind CSS"
+        ]
+    },
+    {
+        "date": "2024 – 2028",
+        "branch": "learn",
+        "title": "Alexandria University",
+        "role": "Cybersecurity major",
+        "story": "I began asking how systems work inside, how they get attacked and how to design them securely.",
+        "skills": [
+            "Cybersecurity",
+            "Databases",
+            "Architecture"
+        ]
+    },
+    {
+        "date": "Oct – Nov 2025",
+        "branch": "work",
+        "title": "Craftex",
+        "role": "Frontend Developer",
+        "story": "I helped build a responsive website on a custom domain and improved its SEO.",
+        "skills": [
+            "Responsive design",
+            "SEO"
+        ]
+    },
+    {
+        "date": "2025 – 2026",
+        "branch": "build",
+        "title": "Going deeper",
+        "role": "Independent learning",
+        "story": "I stopped just learning tools and started learning how to design complete products.",
+        "skills": [
+            "TypeScript",
+            "Next.js",
+            "NestJS",
+            "Prisma"
+        ]
+    },
+    {
+        "date": "Jan – Apr 2026",
+        "branch": "work",
+        "title": "Pearl Travel Group",
+        "role": "Full-Stack Developer",
+        "story": "I built the website, the APIs and the admin dashboard, and delivered in three months.",
+        "skills": [
+            "Next.js",
+            "Express.js",
+            "MongoDB",
+            "RBAC"
+        ]
+    },
+    {
+        "date": "Jan – Jun 2026",
+        "branch": "build",
+        "title": "Bus Tracking System",
+        "role": "Personal project",
+        "story": "I challenged myself with real time: live vehicle tracking for admins, drivers and passengers.",
+        "skills": [
+            "Socket.IO",
+            "Leaflet",
+            "MongoDB"
+        ]
+    },
+    {
+        "date": "Jan – Jun 2026",
+        "branch": "learn",
+        "title": "DEPI",
+        "role": "Software testing track",
+        "story": "I learned that building software matters, and so does proving that it works.",
+        "skills": [
+            "ISTQB",
+            "Selenium",
+            "TestNG",
+            "Postman",
+            "Allure",
+            "Jira"
+        ]
+    },
+    {
+        "date": "Apr – May 2026",
+        "branch": "work",
+        "title": "Haj Ali",
+        "role": "Frontend Web Developer",
+        "story": "I delivered a fast, responsive business website on a custom domain.",
+        "skills": [
+            "Performance",
+            "Responsive design"
+        ]
+    },
+    {
+        "date": "Sep – Dec 2026",
+        "branch": "learn",
+        "title": "NTI",
+        "role": "Frontend training",
+        "story": "I strengthened my frontend foundations.",
+        "skills": [
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "Tailwind CSS"
+        ]
+    },
+    {
+        "date": "Jul 2026 – Present",
+        "branch": "build",
+        "title": "Test Management Platform",
+        "role": "Personal project",
+        "story": "I am building a tool for test cases, execution workflows and role-based access.",
+        "skills": [
+            "NestJS",
+            "Prisma",
+            "PostgreSQL"
+        ]
+    },
+    {
+        "date": "Today",
+        "branch": "build",
+        "title": "Still building",
+        "role": "Continuous learning",
+        "story": "I explore security through projects like CyberRange, and keep going deeper into backend engineering.",
+        "skills": [
+            "Backend",
+            "Security",
+            "System design"
+        ]
+    }
+]

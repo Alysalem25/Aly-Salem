@@ -1,0 +1,50 @@
+{
+    "name": "Aly Salem",
+    "email": "alysalem25t@gmail.com",
+    "phone": "+20 1211 343 515",
+    "location": "Alexandria, Egypt",
+    "photo": "AboutPhoto.jpg",
+    "cv": "/Aly-Salem-CV.pdf",
+    "availability": "",
+    "links": {
+        "GitHub": "https://github.com/Alysalem25",
+        "LinkedIn": "https://linkedin.com/in/alysalem2",
+        "LeetCode": "https://leetcode.com/u/aly25t/"
+    },
+    "skills": {
+        "Front-end": "React.js, Next.js, Vue.js, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS, Bootstrap, Context API, Responsive Design, Framer Motion, Zustand, React Query, Redux Toolkit",
+        "Back-end": "Node.js, Express.js, NestJS, PHP, Laravel, REST APIs, WebSockets, Socket.IO, Authentication, Authorization, RBAC and JWT, MVC architecture, ORM (Prisma)",
+        "Data": "MongoDB, MySQL, SQLite, PostgreSQL, Prisma, Data Modeling, Pagination, Caching, TanStack Query",
+        "Testing and security": "Selenium, TestNG, Allure, Page Object Model (POM), Test Analysis & Design, STLC",
+        "Security": "Cybersecurity fundamentals, OWASP ZAP, secure authentication concepts, input validation, access control",
+        "Tools": "Git, GitHub, Java, Python, C#, R, Pandas, Data Structures & Algorithms, Linux, Bash scripting, Docker, CI/CD, Agile methodologies, Jira , Allure, Postman",
+        "languages": "English , Arabic"
+    },
+    "experience": [
+        [
+            "2024",
+            "Full-Stack Developer training, RMZ Tech",
+            "Built web apps with Vue.js and Laravel, including a client project from scratch."
+        ],
+        [
+            "2 weeks",
+            "Bridge Plus Bootcamp, AUC",
+            "On-campus research and leadership bootcamp with presentations and workshops."
+        ],
+        [
+            "Current",
+            "Alexandria University",
+            "Computer Science, Cybersecurity."
+        ],
+        [
+            "Training",
+            "DEPI and STEM Center programs",
+            "Software development and testing track."
+        ],
+        [
+            "Activities",
+            "Beamline for Schools, NASA Space Apps, OCPC",
+            "Team and competition experience."
+        ]
+    ]
+}

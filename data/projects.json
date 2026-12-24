@@ -1,0 +1,230 @@
+[
+    {
+        "title": "Bus Live Tracking System",
+        "category": "Web",
+        "year": "2026",
+        "description": "Real-time transport management: live GPS tracking, routes and stations, trip scheduling, and dashboards for admins, drivers and passengers.",
+        
+        "stack": [
+            "Next.js",
+            "Express.js",
+            "MongoDB",
+            "Socket.IO",
+            "Tailwind CSS",
+            "JWT"
+        ],
+        "image": ["https://alysalem.vercel.app/busTracking.jpeg","https://alysalem.vercel.app/busTracking.jpeg"],
+        "repo": "https://github.com/Alysalem25/bus-live-tracking-system",
+        "url": null,
+        "featured": true
+    },
+    {
+        "title": "Advanced Crypto Toolkit",
+        "category": "Cybersecurity",
+        "year": "2026",
+        "description": "A modular Python toolkit with AES, DES, 3DES, RSA, hashing and encoding in a desktop GUI, built for learning.",
+        "stack": [
+            "Python",
+            "Tkinter",
+            "PyCryptodome"
+        ],
+        "image": "https://alysalem.vercel.app/crypt1.jpeg",
+        "repo": "https://github.com/Alysalem25/Cryptography-Toolkit",
+        "url": null,
+        "featured": true
+    },
+    {
+        "title": "Pearl Travel Group",
+        "category": "Web",
+        "year": "",
+        "description": "A tourism platform to manage travel packages, bookings and user experience.",
+        "stack": [
+            "Next.js",
+            "Express.js",
+            "MongoDB",
+            "Tailwind CSS"
+        ],
+        "image": "https://alysalem.vercel.app/pearl1.jpeg",
+        "repo": "https://github.com/Alysalem25/pearl-travel-group",
+        "url": null,
+        "featured": true
+    },
+    {
+        "title": "Craftex",
+        "category": "Web",
+        "year": "2025",
+        "description": "A deployed, responsive website on a custom domain, optimized for performance and discoverability.",
+        "stack": [
+            "React",
+            "Node.js",
+            "Framer Motion",
+            "Tailwind CSS"
+        ],
+        "image": "https://alysalem.vercel.app/craftexProject.png",
+        "repo": "https://github.com/Alysalem25/Craftex",
+        "url": "https://craftexeg.com/",
+        "featured": true
+    },
+    {
+        "title": "Coffee Shop",
+        "category": "Web",
+        "year": "2025",
+        "description": "A platform for ordering coffee online.",
+        "stack": [
+            "Next.js",
+            "Framer Motion",
+            "CSS"
+        ],
+        "image": "https://alysalem.vercel.app/coffee_shop.png",
+        "repo": "https://github.com/Alysalem25/Hush",
+        "url": null,
+        "featured": false
+    },
+    {
+        "title": "Online Food Shop",
+        "category": "Web",
+        "year": "2025",
+        "description": "A platform for ordering food online.",
+        "stack": [
+            "HTML",
+            "CSS",
+            "JavaScript"
+        ],
+        "image": "https://alysalem.vercel.app/onlineShoppingProject.png",
+        "repo": "https://github.com/Alysalem25/Online-Shop-for-Food-Beverage",
+        "url": null,
+        "featured": false
+    },
+    {
+        "title": "Article Website",
+        "category": "Web",
+        "year": "2023",
+        "description": "Read and publish articles, with authentication and a rich text editor.",
+        "stack": [
+            "Vue.js",
+            "Express.js",
+            "MongoDB"
+        ],
+        "image": "https://alysalem.vercel.app/articleProject.png",
+        "repo": "https://github.com/Alysalem25/Article",
+        "url": null,
+        "featured": false
+    },
+    {
+        "title": "Aqua Guard",
+        "category": "Web",
+        "year": "2023",
+        "description": "A NASA Space Apps Cairo project for monitoring water quality.",
+        "stack": [
+            "React",
+            "Three.js",
+            "CSS"
+        ],
+        "image": "https://alysalem.vercel.app/aquaGuard.png",
+        "repo": "https://github.com/Alysalem25/Nasa",
+        "url": null,
+        "featured": false
+    },
+    {
+        "title": "University System",
+        "category": "Software",
+        "year": "2025",
+        "description": "A Java application for managing university operations.",
+        "stack": [
+            "Java",
+            "Linked lists"
+        ],
+        "image": "https://alysalem.vercel.app/DSProject.png",
+        "repo": "https://github.com/Alysalem25/University-system",
+        "url": null,
+        "featured": false
+    },
+    {
+        "title": "AI Chess",
+        "category": "Software",
+        "year": "2025",
+        "description": "Play chess against a Minimax AI opponent.",
+        "stack": [
+            "Python",
+            "Minimax"
+        ],
+        "image": "https://alysalem.vercel.app/AiChess.png",
+        "repo": "https://github.com/Alysalem25/AI-Chess",
+        "url": null,
+        "featured": false
+    },
+    {
+        "title": "Test Management Platform",
+        "category": "Software",
+        "year": "",
+        "description": "Organizes test cases, test execution and quality workflows.",
+        "stack": [
+            "Next.js",
+            "NestJS",
+            "Prisma",
+            "PostgreSQL"
+        ],
+        "image": null,
+        "repo": null,
+        "url": null,
+        "featured": false
+    },
+    {
+        "title": "CyberRange",
+        "category": "Cybersecurity",
+        "year": "",
+        "description": "Security training project: find vulnerabilities, fix them, and verify fixes with regression tests.",
+        "stack": [
+            "Python",
+            "Flask",
+            "Pytest",
+            "Bandit",
+            "GitHub Actions"
+        ],
+        "image": null,
+        "repo": null,
+        "url": null,
+        "featured": false
+    },
+    {
+        "title": "Shannon Entropy Detector",
+        "category": "Cybersecurity",
+        "year": "",
+        "description": "Measures file randomness as one signal of suspicious encryption. High entropy alone does not prove ransomware.",
+        "stack": [
+            "C",
+            "POSIX APIs"
+        ],
+        "image": null,
+        "repo": null,
+        "url": null,
+        "featured": false
+    },
+    {
+        "title": "NASA Farmer Assistant",
+        "category": "Software",
+        "year": "",
+        "description": "A concept using satellite data to support farming decisions. Accuracy is not validated.",
+        "stack": [
+            "Python",
+            "NDVI",
+            "SMAP",
+            "GPM"
+        ],
+        "image": null,
+        "repo": null,
+        "url": null,
+        "featured": false
+    },
+    {
+        "title": "PM5 Rowing Analytics",
+        "category": "Software",
+        "year": "",
+        "description": "Processes Concept2 PM5 workout data to study rowing performance.",
+        "stack": [],
+        "image": null,
+        "repo": null,
+        "url": null,
+        "featured": false
+    }
+]

@@ -1,0 +1,1 @@
+.hero-grid{background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:3rem 3rem;mask-image:radial-gradient(circle at var(--x,70%) var(--y,30%),#000,transparent 60%)}
