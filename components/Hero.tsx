@@ -30,6 +30,7 @@ export default function Hero() {
       <div className="grid items-center gap-10 md:grid-cols-[1.4fr_1fr]">
         <div>
       <BigName text="Aly Salem" />
+      <p className="mb-3 text-xl font-semibold md:text-2xl">Full-Stack Developer, backend focused</p>
           <p className="mb-5 flex flex-wrap gap-4 text-mut"><span>{me.location}</span><Clock /></p>
           <h1 className="text-4xl md:text-6xl">
             I build

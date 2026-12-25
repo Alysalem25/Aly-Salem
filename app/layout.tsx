@@ -117,6 +117,7 @@ import Nav from "@/components/Nav";
 import ThemeScript from "@/components/ThemeScript";
 import { Motion, Progress } from "@/components/fx";
 import profile from "@/data/profile.json";
+import Footer from "@/components/Footer";
 import Loader from "@/components/Loader";
 import "./globals.css";
 
@@ -194,12 +195,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
           <Progress />
           <Nav />
           <main className="m-0 w-full">{children}</main>
-          <footer className="wrap flex flex-wrap gap-5 border-t border-line py-8">
-            <span className="mr-auto">{profile.name}</span>
-            {Object.entries(profile.links).map(([label, url]) => (
-              <a key={label} href={url}>{label}</a>
-            ))}
-          </footer>
+          <Footer />
         </Motion>
       </body>
     </html>

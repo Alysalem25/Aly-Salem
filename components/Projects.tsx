@@ -106,10 +106,15 @@ export default function Projects() {
 
       <div className="space-y-8">
         {big.map(([key, p], i) => (
-          <div key={key} className="md:sticky" style={{ top: `${6 + i * 1.5}rem` }}>
-            <motion.article initial={{ opacity: 0, y: 80, rotate: 2 }} whileInView={{ opacity: 1, y: 0, rotate: 0 }} viewport={{ once: true }} transition={{ duration: 0.7 }}>
-              <Link href={`/projects/${key}`} className="group grid overflow-hidden rounded-[2rem] border border-line bg-card shadow-2xl md:min-h-[30rem] md:grid-cols-[1fr_1.4fr]">
-                <div className="flex flex-col justify-between gap-6 p-8">
+          <div key={key} className="md:sticky " style={{ top: `${6 + i * 1.5}rem` }}>
+            <motion.article initial={{ opacity: 0, y: 80, rotate: 2 }} 
+            whileInView={{ opacity: 1, y: 0, rotate: 0 }} viewport={{ once: true }} transition={{ duration: 0.7 }}>
+              <Link href={`/projects/${key}`} 
+              // i want frist colum take 3 and the secont take 9
+                  className="group grid col-start-3 col-end-12 overflow-hidden rounded-[2rem] border border-line bg-card shadow-2xl md:min-h-[30rem] md:grid-cols-12"
+
+>
+                <div className="flex flex-col justify-between gap-6 p-8 md:col-span-3">
                   <p className="font-mono text-sm text-mut">{p.category}, {p.year}</p>
                   <div>
                     <h3 className="mb-3 text-4xl md:text-5xl">{p.title}</h3>
@@ -117,8 +122,10 @@ export default function Projects() {
                   </div>
                   <span className="btn btn-main self-start">Explore project ↗</span>
                 </div>
-                <div className="overflow-hidden">
-                  <img src={p.images[0]} alt={`${p.title} screenshot`} className="h-64 w-full object-cover object-top transition duration-[1200ms] group-hover:scale-110 md:h-full" />
+                <div className="overflow-hidden md:col-span-9">
+                  <img src={p.images[0]} alt={`${p.title} screenshot`} 
+                  className=" w-full object-contain object-top transition 
+                  duration-[1200ms] group-hover:scale-110 md:h-full" />
                 </div>
               </Link>
             </motion.article>
@@ -131,7 +138,7 @@ export default function Projects() {
           {rest.map(([key, p]) => (
             <motion.li layout key={key} initial={{ opacity: 0, x: -30 }} animate={{ opacity: 1, x: 0 }} exit={{ opacity: 0 }} className="border-b border-line">
               <Link href={`/projects/${key}`} onMouseEnter={() => setPreview(p.images[0])} className="group flex items-center gap-4 py-6">
-                <img src={p.images[0]} alt="" className="h-14 w-20 rounded-lg object-cover md:hidden" />
+                <img src={p.images[0]} alt="" className="h-14 w-20 rounded-lg object-contain md:hidden" />
                 <span className="text-2xl font-semibold transition-all duration-300 group-hover:translate-x-4 group-hover:text-ink md:text-5xl">{p.title}</span>
                 <span className="ml-auto text-right font-mono text-sm text-mut">{p.year}</span>
                 <span className="text-2xl transition-transform group-hover:rotate-45">↗</span>
